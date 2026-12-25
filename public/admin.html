@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پنل مدیریت عکس‌ها</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <p class="eyebrow">مدیریت خصوصی</p>
+        <h1>گالری عکس‌های دریافتی</h1>
+      </div>
+      <button id="logout" class="secondary" hidden>خروج</button>
+    </header>
+
+    <section id="login" class="card">
+      <h2>ورود به پنل</h2>
+      <p>رمز مدیریتی را که هنگام اجرای سرور تنظیم کرده‌اید وارد کنید.</p>
+      <form id="loginForm">
+        <label for="password">رمز عبور</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button type="submit">ورود</button>
+      </form>
+      <p id="loginError" class="error" role="alert"></p>
+    </section>
+
+    <section id="gallery" hidden>
+      <div class="toolbar">
+        <div><strong id="count">۰ عکس</strong><span id="updated"></span></div>
+        <button id="refresh">بروزرسانی</button>
+      </div>
+      <p id="status" class="muted" role="status"></p>
+      <div id="photos" class="grid"></div>
+    </section>
+  </main>
+  <script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  direction: rtl;
+  background: #101827;
+  color: #f8fafc;
+  font-family: Vazirmatn, Tahoma, Arial, sans-serif;
+}
+
+body {
+  padding: 24px;
+}
+
+.wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 4px 0 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+}
+
+.eyebrow,
+.muted {
+  color: #9fb0c5;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 13px;
+}
+
+.card {
+  max-width: 440px;
+  background: #1d293b;
+  border: 1px solid #34445c;
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.card p {
+  color: #bdc9d8;
+  line-height: 1.8;
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 16px 0 8px;
+  text-align: right;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #53657c;
+  background: #101827;
+  color: #ffffff;
+  font: inherit;
+  text-align: right;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 17px;
+  background: #2563eb;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+form button[type="submit"] {
+  margin-top: 14px;
+}
+
+button.secondary {
+  background: #475569;
+}
+
+.error {
+  color: #fca5a5 !important;
+  margin: 12px 0 0;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0;
+}
+
+.toolbar span {
+  display: block;
+  color: #9fb0c5;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.photo {
+  overflow: hidden;
+  background: #1d293b;
+  border: 1px solid #34445c;
+  border-radius: 14px;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #0b1220;
+}
+
+.photo .meta {
+  padding: 12px;
+  color: #cbd5e1;
+  font-size: 12px;
+  direction: ltr;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.photo a {
+  color: #93c5fd;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px;
+  }
+
+  header {
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+}
